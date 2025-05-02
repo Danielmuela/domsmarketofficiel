@@ -1,0 +1,221 @@
+/* Styles spécifiques à la page "Services" */
+
+.services {
+    display: flex;
+    flex-wrap: wrap; /* Permet aux services de passer à la ligne sur les petits écrans */
+    justify-content: space-around; /* Répartit les services de manière égale */
+    padding: 20px;
+}
+
+.service {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    margin: 20px;
+    width: 400px; /* Largeur fixe pour chaque service */
+    text-align: center;
+}
+
+.service img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.service h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.service p {
+    margin-bottom: 15px;
+    color: #666;
+}
+
+.service ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 15px;
+}
+
+.service li {
+    margin-bottom: 5px;
+    color: #666;
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .service {
+        width: 100%; /* Les services prennent toute la largeur sur les petits écrans */
+        margin: 10px 0; /* Réduire les marges */
+    }
+}
+
+* Général */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.navbar {
+    background-color: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 20px;
+}
+
+header {
+    text-align: center;
+    padding: 2em;
+    background-color: #fff;
+}
+
+h1, h2, h3 {
+    color: #333;
+}
+
+/* Images */
+.images {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: #fff;
+}
+
+.images img {
+    max-width: 30%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Services et Offres */
+.services, .offres {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.services ul, .offres ul {
+    list-style: none;
+    padding: 0;
+}
+
+.services li, .offres li {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+}
+
+footer a {
+    color: #fff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .images img {
+        max-width: 80%;
+        margin-bottom: 20px;
+    }
+
+    .navbar a {
+        display: block;
+        margin: 10px 0;
+    }
+}
+
+/* Styles spécifiques à la page "À propos" */
+
+/* Présentation améliorée avec CSS Grid */
+.presentation {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex; /* Ajout de flex pour centrer verticalement */
+    align-items: center; /* Centrer verticalement les éléments */
+}
+
+.presentation-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Deux colonnes de taille égale */
+    gap: 20px; /* Espacement entre les éléments de la grille */
+}
+
+.presentation img {
+    width: 50%; /* L'image prend toute la largeur de sa colonne */
+    height: auto;
+    border-radius: 25px;
+    box-shadow: 0 2px 5px #00000033;
+    padding: auto;
+    margin: 20px;
+}
+
+/* Valeurs et Mission (inchangés) */
+.valeurs {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.valeurs ul {
+    list-style: none;
+    padding: 0;
+}
+
+.valeurs li {
+    margin-bottom: 10px;
+}
+
+.mission {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .presentation-grid {
+        grid-template-columns: 1fr; /* Une seule colonne sur les petits écrans */
+    }
+
+    .presentation img {
+        margin-bottom: 20px; /* Ajouter un espace sous l'image */
+    }
+}
